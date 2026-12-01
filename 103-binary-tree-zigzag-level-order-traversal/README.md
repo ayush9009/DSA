@@ -8,7 +8,7 @@
 <strong>Output:</strong> [[3],[20,9],[15,7]]
 </pre>
 
-<p><strong class="example">Example 2:</strong></p>
+<p><strong class="example">Example 2</strong></p>
 
 <pre>
 <strong>Input:</strong> root = [1]
