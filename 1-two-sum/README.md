@@ -29,6 +29,33 @@
 
 <p>&nbsp;</p>
 <p><strong>Constraints:</strong></p>
+<p>
+	vvip excepiton handlign question 
+	op-
+	Hare krishna hare ram
+Hello bro finally hoo nmai
+Exception in thread "main" java.lang.ArithmeticException: / by zero
+        at Main.main(Main.java:17)
+	program crash ho ja ga, kuki catch ko arithmetic exception handle karna tha par vo kar ra null pointer exception handle.
+	public class Main
+{
+	public static void main(String[] args) {
+		System.out.println("Hare krishna hare ram");
+		
+		try{
+		    int a=5;
+		    int b=0;
+		    System.out.println(a/b);
+		}catch(NullPointerException e){
+		    e.printStackTrace();
+		}finally{
+		    System.out.println("Hello bro finally hoo nmai");
+		}
+		
+		System.out.println("yo yo");
+	}
+}
+</p>
 
 <ul>
 	<li><code>2 &lt;= nums.length &lt;= 10<sup>4</sup></code></li>
